@@ -1,0 +1,98 @@
+.pdf-viewer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* ── Info bar ───────────────────────────────────── */
+.viewer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.viewer-bar-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.viewer-file-icon {
+  width: 2.25rem;
+  height: 2.25rem;
+  background: #eef0ff;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.viewer-file-icon svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  color: var(--color-accent);
+}
+
+.viewer-filename {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 480px;
+}
+
+.viewer-job-id {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  margin-top: 0.1rem;
+}
+
+.viewer-job-id code {
+  font-family: ui-monospace, monospace;
+  font-size: 0.72rem;
+  background: #ececec;
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+/* ── Reset button ───────────────────────────────── */
+.btn-reset {
+  flex-shrink: 0;
+  padding: 0.45rem 1rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-card);
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.btn-reset:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+/* ── Side-by-side layout ────────────────────────── */
+.viewer-split {
+  display: flex;
+  gap: 1rem;
+  min-height: 0;
+}
+
+.viewer-split .landmark-panel {
+  width: 300px;
+  flex-shrink: 0;
+  height: 75vh;
+  min-height: 480px;
+}

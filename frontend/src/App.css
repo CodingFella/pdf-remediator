@@ -1,0 +1,64 @@
+.app {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem 2.75rem;
+  width: 100%;
+  max-width: 520px;
+  box-shadow: var(--shadow-card);
+  transition: max-width 0.2s ease;
+}
+
+.app--wide {
+  max-width: 1200px;
+}
+
+.app-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1.75rem;
+}
+
+.app-logo-icon {
+  width: 2rem;
+  height: 2rem;
+  background: var(--color-accent);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.app-logo-icon svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  color: #fff;
+}
+
+.app-logo h1 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-text);
+  letter-spacing: -0.01em;
+}
+
+.app-divider {
+  height: 1px;
+  background: var(--color-border);
+  margin-bottom: 1.75rem;
+}
+
+.app-heading {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-text);
+  letter-spacing: -0.02em;
+  margin-bottom: 0.35rem;
+}
+
+.app-sub {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin-bottom: 1.75rem;
+}

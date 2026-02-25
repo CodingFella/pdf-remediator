@@ -1,0 +1,209 @@
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ── Drop zone ─────────────────────────────────── */
+.drop-zone {
+  border: 1.5px dashed var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 3rem 1.5rem 2.5rem;
+  cursor: pointer;
+  transition: border-color 0.18s, background 0.18s;
+  outline: none;
+  user-select: none;
+}
+
+.drop-zone:hover,
+.drop-zone:focus-visible {
+  border-color: var(--color-accent);
+  background: #f5f7ff;
+}
+
+.drop-zone.dragging {
+  border-color: var(--color-accent);
+  background: #eef0ff;
+}
+
+.drop-zone.uploading {
+  cursor: default;
+  pointer-events: none;
+  opacity: 0.65;
+}
+
+.drop-zone-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* ── Upload icon ───────────────────────────────── */
+.drop-icon-wrap {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background: #f0f2ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+
+.drop-icon-wrap svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--color-accent);
+}
+
+.drop-label {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.drop-sublabel {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+}
+
+.drop-link {
+  color: var(--color-accent);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.drop-limit {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  margin-top: 0.5rem;
+}
+
+/* ── Spinner ────────────────────────────────────── */
+.spinner {
+  display: block;
+  width: 1.75rem;
+  height: 1.75rem;
+  border: 2.5px solid #e5e7eb;
+  border-top-color: var(--color-accent);
+  border-radius: 50%;
+  animation: spin 0.65s linear infinite;
+  margin-bottom: 0.5rem;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ── Alert ──────────────────────────────────────── */
+.alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.alert svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  flex-shrink: 0;
+  margin-top: 0.05rem;
+}
+
+.alert-error {
+  background: var(--color-error-bg);
+  border: 1px solid var(--color-error-border);
+  color: var(--color-error);
+}
+
+/* ── Success card ───────────────────────────────── */
+.success-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 2.25rem 1.5rem 1.75rem;
+  border: 1px solid var(--color-success-border);
+  border-radius: var(--radius-md);
+  background: var(--color-success-bg);
+  text-align: center;
+}
+
+.success-icon-wrap {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background: var(--color-success);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.4rem;
+}
+
+.success-icon-wrap svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  color: #fff;
+}
+
+.success-heading {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #14532d;
+}
+
+.success-filename {
+  font-size: 0.8125rem;
+  color: #166534;
+  word-break: break-all;
+  max-width: 100%;
+}
+
+.success-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.25rem;
+}
+
+.success-meta-label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.success-job-id {
+  font-size: 0.75rem;
+  background: #dcfce7;
+  color: #166534;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-family: ui-monospace, monospace;
+}
+
+.btn-secondary {
+  margin-top: 0.9rem;
+  padding: 0.475rem 1.1rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  border: 1.5px solid #16a34a;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: #16a34a;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.btn-secondary:hover {
+  background: #16a34a;
+  color: #fff;
+}
